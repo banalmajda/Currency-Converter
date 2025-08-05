@@ -71,3 +71,20 @@ input[type="number"]:focus {
   border-color: #337ab7;
   box-shadow: 0 0 5px rgba(51, 122, 183, 0.5);
 }
+
+/* styling convert button */
+.convert-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #337ab7;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 32px;
+}
+
+.convert-button:hover {
+  background-color: #286090;
+}
