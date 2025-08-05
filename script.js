@@ -24,3 +24,7 @@ function convertCurrency() {
     currency: "IDR",
   });
 }
+
+// Tambahkan event listener ke convert button
+const convertButton = document.getElementById("convertButton");
+convertButton.addEventListener("click", convertCurrency);
