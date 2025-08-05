@@ -7,4 +7,10 @@ function convertCurrency() {
   // Ambil nilai dari input Dolar
   const dollarInput = document.getElementById("input-dollar");
   const dollarValue = parseFloat(dollarInput.value);
+
+  // Validasi input
+  if (isNaN(dollarValue)) {
+    alert("Mohon masukkan angka yang valid");
+    return;
+  }
 }
