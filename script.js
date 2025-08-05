@@ -13,4 +13,14 @@ function convertCurrency() {
     alert("Mohon masukkan angka yang valid");
     return;
   }
+
+  // Lakukan konversi
+  const rupiahValue = dollarValue * exchangeRate;
+
+  // Tampilkan hasilnya di output Rupiah
+  const rupiahOutput = document.getElementById("output-rupiah");
+  rupiahOutput.value = rupiahValue.toLocaleString("id-ID", {
+    style: "currency",
+    currency: "IDR",
+  });
 }
